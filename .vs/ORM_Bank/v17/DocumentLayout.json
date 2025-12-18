@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\Desktop\\ORM_Bank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D53FA84-231D-4FCB-AD49-B93A3E6BBF88}|ORM_Bank\\ORM_Bank.csproj|c:\\users\\student\\desktop\\orm_bank\\orm_bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D53FA84-231D-4FCB-AD49-B93A3E6BBF88}|ORM_Bank\\ORM_Bank.csproj|solutionrelative:orm_bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D53FA84-231D-4FCB-AD49-B93A3E6BBF88}|ORM_Bank\\ORM_Bank.csproj|c:\\users\\student\\desktop\\orm_bank\\orm_bank\\models\\credit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D53FA84-231D-4FCB-AD49-B93A3E6BBF88}|ORM_Bank\\ORM_Bank.csproj|solutionrelative:orm_bank\\models\\credit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D53FA84-231D-4FCB-AD49-B93A3E6BBF88}|ORM_Bank\\ORM_Bank.csproj|c:\\users\\student\\desktop\\orm_bank\\orm_bank\\models\\credittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D53FA84-231D-4FCB-AD49-B93A3E6BBF88}|ORM_Bank\\ORM_Bank.csproj|solutionrelative:orm_bank\\models\\credittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D53FA84-231D-4FCB-AD49-B93A3E6BBF88}|ORM_Bank\\ORM_Bank.csproj|c:\\users\\student\\desktop\\orm_bank\\orm_bank\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D53FA84-231D-4FCB-AD49-B93A3E6BBF88}|ORM_Bank\\ORM_Bank.csproj|solutionrelative:orm_bank\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\ORM_Bank\\ORM_Bank\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ORM_Bank\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\ORM_Bank\\ORM_Bank\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "ORM_Bank\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T06:16:35.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreditType.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\ORM_Bank\\ORM_Bank\\Models\\CreditType.cs",
+              "RelativeDocumentMoniker": "ORM_Bank\\Models\\CreditType.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\ORM_Bank\\ORM_Bank\\Models\\CreditType.cs",
+              "RelativeToolTip": "ORM_Bank\\Models\\CreditType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T06:16:33.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Credit.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\ORM_Bank\\ORM_Bank\\Models\\Credit.cs",
+              "RelativeDocumentMoniker": "ORM_Bank\\Models\\Credit.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\ORM_Bank\\ORM_Bank\\Models\\Credit.cs",
+              "RelativeToolTip": "ORM_Bank\\Models\\Credit.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T06:01:24.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\ORM_Bank\\ORM_Bank\\Program.cs",
+              "RelativeDocumentMoniker": "ORM_Bank\\Program.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\ORM_Bank\\ORM_Bank\\Program.cs",
+              "RelativeToolTip": "ORM_Bank\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T04:41:45.547Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
